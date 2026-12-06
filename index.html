@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiwi Fit</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kiwi Fit">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F2F5EF">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-512.png">
+<style>
+  html,body{margin:0;height:100%;background:#F2F5EF;font-family:-apple-system,system-ui,sans-serif;color:#1C2A1F}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;box-sizing:border-box;text-align:center}
+  img{width:120px;height:120px;border-radius:27px}
+  h1{margin:0;font-size:24px;line-height:32px}
+  a{display:inline-block;padding:12px 24px;border-radius:999px;background:#2A8050;color:#fff;text-decoration:none;font-size:16px;font-weight:600}
+  p{margin:0;font-size:14px;line-height:20px;color:#5E6B60}
+</style>
+<script>
+  // Google blocks its login cookies inside an iframe, so open the app as a top-level page.
+  // Auto-open only from the home-screen icon; in Safari stay here so Add to Home Screen picks up this icon.
+  var APP = "https://script.google.com/macros/s/AKfycbwYx5azQL1oURzn6KK51yC0KVC82_OHt2VVEQcRwjgtNbiMmlsE7bMZqQ1atDBWoRCQIg/exec";
+  if (navigator.standalone && APP.indexOf("https://script.google.com/") === 0) location.replace(APP);
+  document.addEventListener("DOMContentLoaded", function () { document.getElementById("go").href = APP; });
+</script>
+</head>
+<body>
+<main>
+  <img src="apple-touch-icon.png" alt="">
+  <h1>Kiwi Fit</h1>
+  <a id="go" href="#">Open Kiwi Fit</a>
+  <p>To add it to your Home Screen: tap Share,<br>then "Add to Home Screen".</p>
+</main>
+</body>
+</html>
